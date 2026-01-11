@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hợp Đồng Thuê Nhà</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
+            /* Cỡ chữ chuẩn văn bản */
+            line-height: 1.4;
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 210mm;
+            /* Khổ A4 */
+            margin: 0 auto;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h3 {
+            margin: 5px 0;
+            font-size: 14pt;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .header h4 {
+            margin: 5px 0;
+            font-size: 13pt;
+            font-weight: bold;
+        }
+
+        .contract-title {
+            text-align: center;
+            font-size: 18pt;
+            font-weight: bold;
+            margin: 25px 0 10px 0;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-weight: bold;
+            font-size: 13pt;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            text-decoration: underline;
+        }
+
+        .info-row {
+            margin-bottom: 5px;
+            display: flex;
+        }
+
+        .info-label {
+            font-weight: bold;
+            min-width: 160px;
+        }
+
+        .info-content {
+            flex: 1;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 12pt;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 6px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        .signatures {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            page-break-inside: avoid;
+        }
+
+        .signature-box {
+            width: 45%;
+            text-align: center;
+        }
+
+        ul,
+        ol {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+            text-align: justify;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        .center {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h3>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</h3>
+            <h4>Độc lập - Tự do - Hạnh phúc</h4>
+            <p>---o0o---</p>
+        </div>
+
+        <div class="contract-title">HỢP ĐỒNG THUÊ NHÀ TRỌ</div>
+        <div class="center italic" style="margin-bottom: 20px;">Số HĐ: {{contractNumber}}</div>
+
+        <p>Hôm nay, ngày {{createDateDay}} tháng {{createDateMonth}} năm {{createDateYear}}, tại {{apartmentAddress}}.
+        </p>
+        <p>Chúng tôi gồm:</p>
+
+        <div style="margin-top: 15px;">
+            <strong>BÊN A (BÊN CHO THUÊ):</strong>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Ông/Bà:</span>
+            <span class="info-content bold" style="text-transform: uppercase;">{{landlordName}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">CMND/CCCD:</span>
+            <span class="info-content">{{landlordIdentity}} &nbsp; Cấp ngày: {{landlordIssueDate}} &nbsp; Tại:
+                {{landlordIssuePlace}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Điện thoại:</span>
+            <span class="info-content">{{landlordPhone}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Tài khoản NH:</span>
+            <span class="info-content">{{landlordBankNumber}} - {{landlordBankName}}</span>
+        </div>
+
+        <div style="margin-top: 15px;">
+            <strong>BÊN B (BÊN THUÊ):</strong>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Ông/Bà:</span>
+            <span class="info-content bold" style="text-transform: uppercase;">{{tenantName}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Ngày sinh:</span>
+            <span class="info-content">{{tenantBirthDate}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">CMND/CCCD:</span>
+            <span class="info-content">{{tenantIdentity}} &nbsp; Cấp ngày: {{tenantIssueDate}} &nbsp; Tại:
+                {{tenantIssuePlace}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">HK thường trú:</span>
+            <span class="info-content">{{tenantPermanentAddress}}</span>
+        </div>
+        <div class="info-row">
+            <span class="info-label">Điện thoại:</span>
+            <span class="info-content">{{tenantPhone}}</span>
+        </div>
+
+        <p style="margin-top: 15px;">Sau khi bàn bạc, hai bên thống nhất ký kết hợp đồng thuê nhà với các điều khoản
+            sau:</p>
+
+        <div class="section-title">ĐIỀU 1: ĐỐI TƯỢNG VÀ MỤC ĐÍCH THUÊ</div>
+        <ol>
+            <li>Bên A đồng ý cho Bên B thuê phòng trọ số <strong>{{roomName}}</strong> tại địa chỉ:
+                {{apartmentAddress}}.</li>
+            <li>Diện tích sử dụng: {{roomArea}} m². Số người ở tối đa: {{maxOccupancy}} người.</li>
+            <li>Mục đích thuê: Sử dụng để ở, không dùng vào mục đích kinh doanh trái phép hoặc kho bãi chứa hàng cấm.
+            </li>
+        </ol>
+
+        <div class="section-title">ĐIỀU 2: THỜI HẠN VÀ GIÁ THUÊ</div>
+        <ol>
+            <li>
+                <strong>Thời hạn thuê:</strong> {{rentPeriod}} tháng. Tính từ ngày {{startDate}} đến hết ngày
+                {{endDate}}.
+            </li>
+            <li>
+                <strong>Loại hợp đồng:</strong> {{contractType}}
+            </li>
+
+            <li>
+                <strong>Giá thuê:</strong> <span class="bold">{{rentalPrice}} VNĐ/tháng</span>.
+                <br><span class="italic">{{rentalPriceWords}}</span>.
+                <br>Giá thuê chưa bao gồm tiền điện, nước, internet và các dịch vụ khác.
+            </li>
+            <li>
+                <strong>Phương thức thanh toán:</strong> Thanh toán {{paymentPeriod}} tháng/lần, từ ngày 01 đến ngày 05
+                dương lịch hàng tháng.
+            </li>
+        </ol>
+
+        <div class="section-title">ĐIỀU 3: ĐẶT CỌC (DEPOSIT)</div>
+        <ol>
+            <li>
+                Bên B đặt cọc cho Bên A số tiền là: <span class="bold">{{deposit}} VNĐ</span>.
+                <br><span class="italic">{{depositWords}}</span>.
+            </li>
+            <li>
+                Tiền cọc dùng để đảm bảo thực hiện hợp đồng và sẽ được hoàn trả cho Bên B khi hết hạn hợp đồng, sau khi
+                đã trừ đi các khoản phí dịch vụ còn thiếu hoặc chi phí sửa chữa hư hỏng (nếu có).
+            </li>
+            <li>
+                Nếu Bên B chấm dứt hợp đồng trước thời hạn mà không có lý do chính đáng hoặc không báo trước theo quy
+                định, Bên B sẽ mất toàn bộ số tiền cọc.
+            </li>
+        </ol>
+
+        <div class="section-title">ĐIỀU 4: DỊCH VỤ VÀ TIỆN ÍCH</div>
+        <p>Bên B cam kết thanh toán đầy đủ các khoản phí dịch vụ sau:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 50px;">STT</th>
+                    <th>Khoản mục</th>
+                    <th>Đơn giá / Cách tính</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{services}}
+            </tbody>
+        </table>
+        
+        <div class="section-title">ĐIỀU 5: QUYỀN VÀ NGHĨA VỤ CỦA BÊN B</div>
+        <ol>
+            <li>Thanh toán tiền thuê và tiền dịch vụ đầy đủ, đúng hạn.</li>
+            <li>Sử dụng trang thiết bị ngôi nhà đúng mục đích. Tự bảo quản tài sản cá nhân. Tự chịu trách nhiệm sửa chữa
+                các hư hỏng nhỏ do quá trình sử dụng gây ra (bóng đèn, vòi nước...).</li>
+            <li><strong>Không được phép:</strong>
+                <ul>
+                    <li>Không khoan đục tường, thay đổi kết cấu phòng khi chưa được sự đồng ý của Bên A.</li>
+                    <li>Không tàng trữ chất cháy nổ, ma túy, hàng cấm, vũ khí trong phòng trọ.</li>
+                    <li>Không gây ồn ào, mất trật tự ảnh hưởng đến các phòng lân cận (đặc biệt sau 22h00).</li>
+                    <li>Không được tự ý chuyển nhượng hợp đồng hoặc cho người khác thuê lại.</li>
+                </ul>
+            </li>
+            <li>Chấp hành nghiêm chỉnh quy định về tạm trú tạm vắng và Nội quy khu trọ.</li>
+        </ol>
+
+        <div class="section-title">ĐIỀU 6: QUYỀN VÀ NGHĨA VỤ CỦA BÊN A</div>
+        <ol>
+            <li>Bàn giao phòng và các trang thiết bị cho Bên B đúng ngày hiệu lực hợp đồng.</li>
+            <li>Đảm bảo quyền sử dụng riêng rẽ và trọn vẹn cho Bên B.</li>
+            <li>Có trách nhiệm sửa chữa các hư hỏng liên quan đến kết cấu nhà (thấm dột, nứt tường, hệ thống điện nước
+                âm tường) không do lỗi của Bên B.</li>
+            <li>Có quyền đơn phương chấm dứt hợp đồng nếu Bên B vi phạm nghiêm trọng các điều khoản (quá hạn đóng tiền
+                quá 15 ngày, gây gổ đánh nhau, tàng trữ hàng cấm) và không phải hoàn trả tiền cọc.</li>
+        </ol>
+
+        <div class="section-title">ĐIỀU 7: ĐIỀU KHOẢN CHUNG</div>
+        <ol>
+            <li>Hai bên cam kết thực hiện đúng các điều khoản đã ghi trong hợp đồng.</li>
+            <li>Nếu một trong hai bên muốn chấm dứt hợp đồng trước thời hạn thì phải thông báo cho bên kia biết trước ít
+                nhất <strong>30 ngày</strong>.</li>
+            <li>Hợp đồng này được lập thành 02 bản có giá trị pháp lý như nhau, mỗi bên giữ 01 bản.</li>
+        </ol>
+
+        <p><strong>Ghi chú thêm:</strong> {{note}}</p>
+
+        <div class="signatures">
+            <div class="signature-box">
+                <h4>ĐẠI DIỆN BÊN A</h4>
+                <p>(Ký và ghi rõ họ tên)</p>
+                <p style="margin-top: 100px; font-weight: bold;">{{landlordName}}</p>
+            </div>
+            <div class="signature-box">
+                <h4>ĐẠI DIỆN BÊN B</h4>
+                <p>(Ký và ghi rõ họ tên)</p>
+                <p style="margin-top: 100px; font-weight: bold;">{{tenantName}}</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

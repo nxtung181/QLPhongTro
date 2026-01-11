@@ -1,0 +1,253 @@
+{
+  "users": [
+    {
+      "id": "b34b",
+      "fullName": "Cao",
+      "email": "caonguyen18012003@gmail.com",
+      "password": "Cao123456@",
+      "agreeToTerms": true
+    },
+    {
+      "id": "811c",
+      "fullName": "aaa",
+      "email": "o@gmail.coma",
+      "password": "123456aa@13dC",
+      "agreeToTerms": true
+    }
+  ],
+  "buildings": [
+    {
+      "id": "building-1",
+      "name": "Nhà trọ Hòa Bình",
+      "address": "123 Đường Lê Lợi, Quận 1, TP.HCM",
+      "number_of_floors": 4,
+      "number_of_rooms": 24,
+      "rented_rooms": 18,
+      "occupancy_rate": 75,
+      "note": "Nhà trọ gần trung tâm thành phố",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-2",
+      "name": "Nhà trọ Thanh Bình",
+      "address": "456 Đường Nguyễn Huệ, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 16,
+      "rented_rooms": 12,
+      "occupancy_rate": 75,
+      "note": "Gần trường đại học",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-3",
+      "name": "Nhà trọ An Khang",
+      "address": "789 Đường Trần Hưng Đạo, Quận 5, TP.HCM",
+      "number_of_floors": 3,
+      "number_of_rooms": 12,
+      "rented_rooms": 3,
+      "occupancy_rate": 25,
+      "note": "Khu vực yên tĩnh, an ninh tốt",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-4",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 20,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-5",
+      "name": "Nhà trọ Cây Xanh",
+      "address": "222 Đường Ba Tháng Hai, Quận 10, TP.HCM",
+      "number_of_floors": 6,
+      "number_of_rooms": 30,
+      "rented_rooms": 3,
+      "occupancy_rate": 90,
+      "note": "Có gác lửng, ban công thoáng mát",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-6",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 20,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-7",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 20,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-8",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 20,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-9",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 1,
+      "number_of_rooms": 21,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh tốt, gần chợ bla bla",
+      "landlord_id": "b34b"
+    },
+    {
+      "id": "building-10",
+      "name": "Nhà trọ Hạnh Phúc",
+      "address": "101 Đường Võ Văn Tần, Quận 3, TP.HCM",
+      "number_of_floors": 5,
+      "number_of_rooms": 10,
+      "rented_rooms": 10,
+      "occupancy_rate": 50,
+      "note": "Gần bệnh viện, khu an ninh",
+      "landlord_id": "b34b"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-b1-101",
+      "buildingId": "building-1",
+      "room_number": "101",
+      "floor": 1,
+      "area": 25,
+      "price": 2500000,
+      "status": "Đã thuê",
+      "tenant_name": "Nguyễn Văn A",
+      "note": "Phòng góc, view đẹp"
+    },
+    {
+      "id": "room-b1-102",
+      "buildingId": "building-1",
+      "room_number": "102",
+      "floor": 1,
+      "area": 22,
+      "price": 2200000,
+      "status": "Đã thuê",
+      "tenant_name": "Trần Thị B",
+      "note": ""
+    },
+    {
+      "id": "room-b1-103",
+      "buildingId": "building-1",
+      "room_number": "103",
+      "floor": 1,
+      "area": 23,
+      "price": 2300000,
+      "status": "Trống",
+      "tenant_name": null,
+      "note": ""
+    },
+    {
+      "id": "room-b1-104",
+      "buildingId": "building-1",
+      "room_number": "104",
+      "floor": 1,
+      "area": 24,
+      "price": 2400000,
+      "status": "Đã cọc",
+      "tenant_name": "Lê Văn C (Sắp vào)",
+      "note": "Đã nhận cọc 1 triệu"
+    },
+    {
+      "id": "room-b1-105",
+      "buildingId": "building-1",
+      "room_number": "105",
+      "floor": 1,
+      "area": 25,
+      "price": 2500000,
+      "status": "Bảo trì",
+      "tenant_name": null,
+      "note": "Sửa chữa điều hòa"
+    },
+    {
+      "id": "room-b1-201",
+      "buildingId": "building-1",
+      "room_number": "201",
+      "floor": 2,
+      "area": 26,
+      "price": 2600000,
+      "status": "Đã thuê",
+      "tenant_name": "Phạm Thị D",
+      "note": ""
+    },
+    {
+      "id": "room-b1-202",
+      "buildingId": "building-1",
+      "room_number": "202",
+      "floor": 2,
+      "area": 21,
+      "price": 2100000,
+      "status": "Trống",
+      "tenant_name": null,
+      "note": "Phòng mới sơn lại"
+    },
+    {
+      "id": "room-b1-203",
+      "buildingId": "building-1",
+      "room_number": "203",
+      "floor": 2,
+      "area": 22,
+      "price": 2200000,
+      "status": "Trống",
+      "tenant_name": null,
+      "note": ""
+    },
+    {
+      "id": "room-b1-301",
+      "buildingId": "building-1",
+      "room_number": "301",
+      "floor": 3,
+      "area": 30,
+      "price": 3000000,
+      "status": "Đã thuê",
+      "tenant_name": "Hoàng Văn E",
+      "note": "Phòng lớn nhất"
+    },
+    {
+      "id": "room-b1-302",
+      "buildingId": "building-1",
+      "room_number": "302",
+      "floor": 3,
+      "area": 28,
+      "price": 2800000,
+      "status": "Đã thuê",
+      "tenant_name": "Vũ Thị F",
+      "note": "Có ban công"
+    },
+    {
+      "id": "room-b2-101",
+      "buildingId": "building-2",
+      "room_number": "101",
+      "floor": 1,
+      "area": 20,
+      "price": 2000000,
+      "status": "Đã thuê",
+      "tenant_name": "Người thuê G",
+      "note": ""
+    }
+  ]
+}
